@@ -1,5 +1,3 @@
-# How to Add Unsupported Language
-
 Thank you for your initiative to contribute a translation for an unsupported language! While the application does not officially support this language, you can use a workaround to integrate it effectively.
 
 ## Officially Supported Languages
